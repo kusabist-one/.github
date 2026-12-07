@@ -4,9 +4,9 @@
 
 <br><br>
 
-<a href="https://kusabist.one/"><img src="https://img.shields.io/badge/Website-kusabist.one-19c8d2?style=for-the-badge&labelColor=0b1320" alt="Website: kusabist.one"></a>
-<a href="https://kusabist.one/column"><img src="https://img.shields.io/badge/Column-%E3%82%B3%E3%83%A9%E3%83%A0-4fa8e6?style=for-the-badge&labelColor=0b1320" alt="コラム"></a>
-<a href="https://kusabist.one/contact"><img src="https://img.shields.io/badge/Contact-%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B-7c8cf8?style=for-the-badge&labelColor=0b1320" alt="お問い合わせ"></a>
+<a href="https://kusabist.one/"><img src="./assets/btn-website.png" alt="Website: kusabist.one" height="36"></a>
+<a href="https://kusabist.one/column"><img src="./assets/btn-column.png" alt="コラム" height="36"></a>
+<a href="https://kusabist.one/contact"><img src="./assets/btn-contact.png" alt="お問い合わせ" height="36"></a>
 
 <br><br>
 
@@ -64,14 +64,12 @@ AI の導入、業務の仕組みづくり、ホームページ制作を通じ�
     <td width="50%" valign="top">
       <a href="https://github.com/kusabist-one/japanese-rag-eval-kit"><b>japanese-rag-eval-kit</b></a><br>
       <sub>製造業の文書を題材にした、日本語の文書 Q&amp;A（RAG）の評価キットと、モデルの比較結果。出典つきで答えられるか、資料に答えがないときに断れるかを測ります。</sub><br><br>
-      <img src="https://img.shields.io/badge/RAG-evaluation-19c8d2?style=flat-square&labelColor=0b1320" alt="RAG evaluation">
-      <img src="https://img.shields.io/badge/LLM-on--premise-7c8cf8?style=flat-square&labelColor=0b1320" alt="On-premise LLM">
+      <sub><code>RAG</code> <code>評価</code> <code>ローカル LLM</code></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/kusabist-one/kusabist-insight"><b>kusabist-insight</b></a><br>
       <sub>Kusabist が運用しているアクセス解析。<a href="https://github.com/RavelloH/InsightFlare">InsightFlare</a> のフォークで、Cloudflare Workers の上で動かしています。</sub><br><br>
-      <img src="https://img.shields.io/badge/TypeScript-analytics-19c8d2?style=flat-square&labelColor=0b1320" alt="TypeScript">
-      <img src="https://img.shields.io/badge/Cloudflare-Workers-7c8cf8?style=flat-square&labelColor=0b1320" alt="Cloudflare Workers">
+      <sub><code>TypeScript</code> <code>アクセス解析</code> <code>Cloudflare Workers</code></sub>
     </td>
   </tr>
 </table>
