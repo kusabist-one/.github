@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://kusabist.one/"><img src="./assets/banner.png" alt="Kusabist — 先端技術を、日常の便利につなぐ。" width="100%"></a>
+<a href="https://kusabist.one/"><img src="./assets/banner.png" alt="Kusabist — 技術と人をつなぐ、その要に。" width="100%"></a>
 
 <br><br>
 
